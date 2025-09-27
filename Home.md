@@ -1,1 +1,1 @@
-Welcome to the IDK wiki!
+![alt](https://cdn.discordapp.com/attachments/916242790617350144/1417184644515893370/ahhhhh.jpg?ex=68d8b8cd&is=68d7674d&hm=2aa620b07215fcaf67cde0393ff7d37fc929468ceb393e1f04daf1ec28287d2a&)Welcome to the IDK wiki!
