@@ -1,2 +1,1 @@
-
-![alt](https://www.google.com/imgres?q=osu&imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F29%2FOsu%2521_logo_2024.png&imgrefurl=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FOsu!&docid=4-Kzy18eFFYaYM&tbnid=awB2_fNNzzAggM&vet=12ahUKEwjEh7fkh_mPAxVRZvUHHUo8AKkQM3oECB8QAA..i&w=1024&h=1024&hcb=2&ved=2ahUKEwjEh7fkh_mPAxVRZvUHHUo8AKkQM3oECB8QAA)
+่
