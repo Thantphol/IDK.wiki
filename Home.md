@@ -1,1 +1,2 @@
-!(https://cdn.discordapp.com/attachments/916242790617350144/1417184644515893370/ahhhhh.jpg?ex=68d8b8cd&is=68d7674d&hm=2aa620b07215fcaf67cde0393ff7d37fc929468ceb393e1f04daf1ec28287d2a&)Welcome to the IDK wiki!
+
+![alt](https://www.google.com/imgres?q=osu&imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F29%2FOsu%2521_logo_2024.png&imgrefurl=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FOsu!&docid=4-Kzy18eFFYaYM&tbnid=awB2_fNNzzAggM&vet=12ahUKEwjEh7fkh_mPAxVRZvUHHUo8AKkQM3oECB8QAA..i&w=1024&h=1024&hcb=2&ved=2ahUKEwjEh7fkh_mPAxVRZvUHHUo8AKkQM3oECB8QAA)
